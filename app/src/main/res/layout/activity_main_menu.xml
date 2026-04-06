@@ -1,0 +1,87 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0048FF"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/txtTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🐔 Chicken Shooter 🐔"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="20dp"/>
+
+
+    <!-- Thanh âm lượng -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Âm lượng:"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp" />
+
+    <SeekBar
+        android:id="@+id/volumeSeekBar"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="30dp" />
+
+    <!-- Chọn player -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="30dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnPrevPlayer"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:text="◀" />
+
+        <ImageView
+            android:id="@+id/playerImage"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_marginHorizontal="20dp" />
+
+        <Button
+            android:id="@+id/btnNextPlayer"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:text="▶" />
+    </LinearLayout>
+
+    <!-- Các nút -->
+    <Button
+        android:id="@+id/btnRules"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:text="📜 Quy tắc chơi"
+        android:textSize="18sp" />
+
+    <Button
+        android:id="@+id/btnPlay"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="▶️ Chơi"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnExit"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="❌ Thoát"
+        android:textSize="18sp" />
+</LinearLayout>
